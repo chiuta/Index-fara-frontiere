@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "index-fara-frontiere",
   "name": "Index fără frontiere — catalog de single-file HTML apps",
-  "version": "1.2.3",
-  "updated": "2026-11-22",
+  "version": "1.2.4",
+  "updated": "2026-11-29",
   "description": "Catalog single-file HTML: colecția proprie de pe chiuta.github.io, plus resursele externe relevante. Offline-first, zero dependențe, zero telemetrie, un singur fișier.",
   "egress": [],
   "permissions": [
@@ -13,8 +13,8 @@
   "storageKeys": [
     "index-fara-frontiere.lang"
   ],
-  "sizeBytes": 354980,
-  "sha256": "5c4dafd7bdac4eabc7d50bb90ea2a3ba36e5ac629a3531e9a770d58600519e1f",
+  "sizeBytes": 365364,
+  "sha256": "48a8622ae7254391ad9fbc2a056e39658816b425bdcc8bd915187d44713b407c",
   "csp": {
     "present": true,
     "directives": {

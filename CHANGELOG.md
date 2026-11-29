@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.4 — 2026-11-29
+
+- Nou: căutare după intenție — fraze ca „vreau să traduc un text” sau „I want to check my essay for plagiarism” găsesc și aplicațiile potrivite sensului, nu doar cele care conțin cuvântul. Este o potrivire pe rădăcini de cuvinte-cheie în cele 8 limbi (tabelul `INTENTS` din script), calculată local; nu este AI și nu înțelege orice formulare. O notă arată ce intrări au fost incluse după sens.
+- Nou: „Aplicația săptămânii” — una dintre cele 8 aplicații proprii, aleasă determinist din data calendaristică (săptămâna începe luni; aceeași pentru toți, fără istoric, fără stare salvată, fără notificări).
+- Texte noi în 8 limbi (neromânele, asistate de AI). Test nou: `tests/intent-week.test.mjs`.
+
 ## 1.2.3 — 2026-11-19
 
 - La 320 px antetul depășea lățimea (346 > 320 px): sigla „◈ index fără frontiere” (fără trecere pe rând nou), selectorul de limbă și butonul de temă nu încăpeau pe același rând, iar pagina derula orizontal în toate cele 8 limbi; pe ecrane înguste (≤ 420 px) sigla poate trece pe două rânduri (constatat de bateria adversarială din 19 noiembrie 2026; verificat înainte/după: 347 → 320 px la 320 px, în toate cele 8 limbi)

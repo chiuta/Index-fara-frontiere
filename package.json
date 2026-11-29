@@ -5,7 +5,7 @@
   "license": "MIT",
   "private": true,
   "scripts": {
-    "test": "node tests/app.test.mjs && node tests/iffx.test.mjs"
+    "test": "node tests/app.test.mjs && node tests/iffx.test.mjs && node tests/intent-week.test.mjs"
   },
   "devDependencies": {
     "playwright": "^1.48.0"

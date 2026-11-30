@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.4 — 2026-11-30
+
+fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
+
 ## 1.2.3 — 2026-11-19
 
 - La 320 px antetul depășea lățimea (346 > 320 px): sigla „◈ index fără frontiere” (fără trecere pe rând nou), selectorul de limbă și butonul de temă nu încăpeau pe același rând, iar pagina derula orizontal în toate cele 8 limbi; pe ecrane înguste (≤ 420 px) sigla poate trece pe două rânduri (constatat de bateria adversarială din 19 noiembrie 2026; verificat înainte/după: 347 → 320 px la 320 px, în toate cele 8 limbi)

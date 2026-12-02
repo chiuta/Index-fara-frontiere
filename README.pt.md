@@ -38,4 +38,4 @@ Sem rastreamento, sem pedidos de rede (CSP `connect-src none`), sem contas. Os d
 
 ## Licença
 
-MIT — ver [LICENSE](LICENSE).
+Apache-2.0 — ver [LICENSE](LICENSE).

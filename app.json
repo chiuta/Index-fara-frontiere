@@ -13,8 +13,8 @@
   "storageKeys": [
     "index-fara-frontiere.lang"
   ],
-  "sizeBytes": 378922,
-  "sha256": "a788181b818ea2c2854a3772ce9dd6a156643b01b8912a7c59e29d1688c1f39d",
+  "sizeBytes": 379200,
+  "sha256": "96a15a3e9db635df3c48d09eb7f8da4e187febee8cf126d5b82d99fa4a985663",
   "csp": {
     "present": true,
     "directives": {
@@ -57,7 +57,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "view",

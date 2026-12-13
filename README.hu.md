@@ -6,7 +6,7 @@ Egyfájlos HTML-alkalmazások katalógusa: a chiuta.github.io gyűjtemény és r
 
 **[Alkalmazás megnyitása →](https://index-fara-frontiere.chiuta.ro/)**
 
-_Verzió: 1.2.4 · Utolsó frissítés: 2026-11-30_
+_Verzió: 1.2.5 · Utolsó frissítés: 2026-12-13_
 
 | 1 | 2 | 3 |
 |---|---|---|

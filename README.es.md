@@ -6,7 +6,7 @@ Catálogo de aplicaciones HTML de archivo único: la colección de chiuta.github
 
 **[Abrir la aplicación →](https://index-fara-frontiere.chiuta.ro/)**
 
-_Versión: 1.2.4 · Última actualización: 2026-11-30_
+_Versión: 1.2.5 · Última actualización: 2026-12-13_
 
 | 1 | 2 | 3 |
 |---|---|---|

@@ -6,7 +6,7 @@ Catalog of single-file HTML apps: the chiuta.github.io collection plus relevant 
 
 **[Open the app →](https://index-fara-frontiere.chiuta.ro/)**
 
-_Version: 1.2.4 · Last updated: 2026-11-30_
+_Version: 1.2.5 · Last updated: 2026-12-13_
 
 | 1 | 2 | 3 |
 |---|---|---|

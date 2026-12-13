@@ -6,7 +6,7 @@ Katalog von Einzeldatei-HTML-Apps: die Sammlung von chiuta.github.io plus releva
 
 **[App öffnen →](https://index-fara-frontiere.chiuta.ro/)**
 
-_Version: 1.2.4 · Letzte Aktualisierung: 2026-11-30_
+_Version: 1.2.5 · Letzte Aktualisierung: 2026-12-13_
 
 | 1 | 2 | 3 |
 |---|---|---|

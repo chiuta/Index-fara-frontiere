@@ -13,8 +13,8 @@
   "storageKeys": [
     "index-fara-frontiere.lang"
   ],
-  "sizeBytes": 411448,
-  "sha256": "fc6d21bc29c4ed3f74ea1932be5b5aa0a88c27f91424b791cca1188c3c434590",
+  "sizeBytes": 411729,
+  "sha256": "f7d2602302079f190b4cdc36d556bba2dda2257cbf9c38099718e5e7df9f68f4",
   "csp": {
     "present": true,
     "directives": {

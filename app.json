@@ -13,8 +13,8 @@
   "storageKeys": [
     "index-fara-frontiere.lang"
   ],
-  "sizeBytes": 378922,
-  "sha256": "a788181b818ea2c2854a3772ce9dd6a156643b01b8912a7c59e29d1688c1f39d",
+  "sizeBytes": 408512,
+  "sha256": "7d1a27196e19b4e94601bbf9dfa1191e41edd2ad564c2494f51d36712b86edbd",
   "csp": {
     "present": true,
     "directives": {
@@ -53,19 +53,32 @@
       "a11y",
       "share",
       "ux",
-      "label"
+      "label",
+      "quality"
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "view",
       "a11y",
       "share",
       "ux",
-      "label"
+      "label",
+      "quality"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 92,
+      "a11y": 100,
+      "bp": 96,
+      "seo": 92
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
